@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+  --green: #1a7a3c;
+  --green2: #25a855;
+  --green-light: #e8f5ee;
+  --gold: #c8970a;
+  --gold-light: #fdf6e3;
+  --border: #e2e8f0;
+  --text: #1a202c;
+  --muted: #718096;
+  --red: #e63946;
+  --bg: #f7f9fc;
+  --white: #ffffff;
+  --nav-height: 60px;
+  --header-height: 60px;
+}
+
+html, body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+}
+
+.main-content {
+  padding: 12px 12px calc(var(--nav-height) + 16px);
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* Scrollbar hide for mobile feel */
+::-webkit-scrollbar { display: none; }
+* { scrollbar-width: none; }
